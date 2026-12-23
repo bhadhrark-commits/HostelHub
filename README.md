@@ -25,3 +25,9 @@ D. Reports and Data Management 1. Save student details in CSV.
                                3. Maintain fee payment records. 
                                4. Load previous records. 
                                5. Generate occupancy and fee collection reports. 
+
+Dande Tanvi
+Deepika Haridoss
+Bhadhra Krishna
+Charishma Manthara
+
